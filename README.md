@@ -155,4 +155,4 @@ Run `pnpm test`, `pnpm typecheck` and `pnpm lint` before opening a pull request.
 
 ## License
 
-No license file has been added yet.
+TierList is licensed under the [GNU General Public License v3.0](LICENSE).

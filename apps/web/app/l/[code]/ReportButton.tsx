@@ -82,7 +82,7 @@ export function ReportButton({ code, baseUrl }: ReportButtonProps) {
   return (
     <div data-testid="report-form" style={form}>
       <label style={label}>
-        Why
+        Reason
         <select
           data-testid="report-reason"
           value={reason}

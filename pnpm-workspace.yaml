@@ -14,7 +14,7 @@ packages:
 # takes that nesting out of every path.
 #
 # Necessary, not sufficient: from the long path of a git worktree the build
-# still fails. See "Android: the native build" in docs/superpowers/BACKLOG.md.
+# still fails.
 #
 # Cost: weaker protection against phantom dependencies, since hoisting makes
 # undeclared packages resolvable. The `overrides` block below is what keeps
